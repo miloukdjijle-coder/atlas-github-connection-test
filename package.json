@@ -1,0 +1,17 @@
+{
+  "name": "atlas-github-connection-test",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Atlas COD profit calculator for Algerian e-commerce",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
